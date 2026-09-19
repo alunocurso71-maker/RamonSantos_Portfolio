@@ -340,7 +340,6 @@ img {
    HERO SECTION
 ══════════════════════════════ */
 .hero {
-  min-height: 100vh;
   display: flex;
   align-items: center;
   position: relative;
@@ -389,7 +388,7 @@ img {
   grid-template-columns: 1fr 1fr;
   gap: 4rem;
   align-items: center;
-  padding: 5rem 0 3rem;
+  padding: 4rem 0;
 }
 
 /* Hero Text */
@@ -414,7 +413,7 @@ img {
 }
 
 .hero-title {
-  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-size: clamp(2.8rem, 5.5vw, 4.2rem);
   font-weight: 800;
   line-height: 1.1;
   letter-spacing: -0.03em;
@@ -429,7 +428,7 @@ img {
 }
 
 .hero-typewriter {
-  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  font-size: clamp(1.3rem, 2.8vw, 1.8rem);
   font-weight: 600;
   color: var(--accent);
   margin-bottom: 1.2rem;
@@ -457,10 +456,10 @@ img {
 }
 
 .hero-subtitle {
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   color: var(--text-muted);
-  margin-bottom: 2.2rem;
-  max-width: 440px;
+  margin-bottom: 2.5rem;
+  max-width: 480px;
   line-height: 1.7;
 }
 
@@ -550,8 +549,8 @@ img {
 
 .profile-showcase {
   position: relative;
-  width: 340px;
-  height: 340px;
+  width: 380px;
+  height: 380px;
 }
 
 .profile-ring {
@@ -890,6 +889,96 @@ section {
 }
 
 .timeline-content p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.timeline-list {
+  padding-left: 1.2rem;
+  margin-top: 0.5rem;
+  list-style: disc;
+}
+
+.timeline-list li {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.4rem;
+}
+
+/* Nested Company Timeline */
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.company-header h3 {
+  font-size: 1.15rem;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.company-roles {
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.company-roles::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: var(--border);
+}
+
+.role-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.role-item:last-child {
+  margin-bottom: 0;
+}
+
+.role-dot {
+  position: absolute;
+  left: -1.5rem;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+  border: 2px solid var(--bg-card);
+  transition: background 0.3s;
+}
+
+.role-item:hover .role-dot {
+  background: var(--accent);
+}
+
+.role-item h4 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.role-item h5 {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+}
+
+.role-item p {
   font-size: 0.85rem;
   color: var(--text-muted);
 }

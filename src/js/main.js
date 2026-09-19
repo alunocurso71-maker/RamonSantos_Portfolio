@@ -24,7 +24,7 @@ const translations = {
     "about.subtitle": "Conheça mais",
     "about.title": "Sobre Mim",
     "about.intro": "Engenheiro de Dados focado em pipelines confiáveis e soluções escaláveis em nuvem.",
-    "about.description": "Profissional de dados com forte atuação em iniciativas de FinOps multicloud (AWS, Azure, GCP, OCI), estruturando bases analíticas diárias de custos. Experiência no desenvolvimento de automações, como a ingestão de cotação do dólar, e na criação de inventários de recursos cloud (discos, VMs e afins) na OCI. Sólida vivência técnica com PySpark, SQL, Databricks, Azure Data Factory e Delta Lake na construção de pipelines de dados confiáveis.",
+    "about.description": "<p>Atualmente atuo como Engenheiro de Dados Pleno, trabalhando de ponta a ponta na construção e evolução de soluções analíticas em nuvem. No dia a dia, minha responsabilidade vai desde a integração e ingestão de diversas fontes até o processamento, modelagem e disponibilização dos dados em arquitetura Medallion, utilizando fortemente PySpark, SQL, Databricks e Azure Data Factory.</p><p>Tenho forte vivência na consolidação de domínios complexos de negócio — como FinOps multicloud (AWS, Azure, GCP, OCI), rotinas de suprimentos e finanças no ecossistema SAP (ERP, Ariba, Guepardo) — transformando dados dispersos em visões integradas e confiáveis que geram valor real para as áreas de negócio e tomada de decisão.</p><p>Além do desenvolvimento de pipelines escaláveis, atuo na governança do ambiente de dados, orquestração de workflows e práticas de DataOps (versionamento, CI/CD) utilizando ferramentas como Azure DevOps. Sou apaixonado por resolver problemas de arquitetura de dados e por construir pontes entre a engenharia técnica e as pessoas que utilizam as informações na prática.</p>",
     "about.education": "Formação",
     "about.experience": "Experiência",
     "about.certifications": "Certificações",
@@ -33,8 +33,11 @@ const translations = {
     "about.exp.value": "2+ anos",
     "about.cert.value": "Databricks, FinOps, Ada",
 
-    "timeline.qsoft.period": "Fev 2026 — Presente",
-    "timeline.qsoft.title": "Data Engineering Assistant — QSOFT",
+    "timeline.qsoft2.period": "Set 2026 — Presente",
+    "timeline.qsoft2.title": "Engenheiro de Dados Pleno",
+    "timeline.qsoft2.desc": "Atuação no ecossistema SAP ERP da Unimed, abrangendo os módulos MM (Materials Management) e FI (Financials), além das frentes SAP Ariba e Guepardo. Responsável pelo processamento e evolução de dados de requisições, pedidos, contratos, fornecedores, informações contábeis e títulos de clientes/fornecedores, incluindo disponibilização de dados históricos e avaliação de impactos técnicos.<br><br>No SAP Ariba, atuação sobre dados de fornecedores e processos de aprovação com mapeamento de campos para análises de Lead Time. No Guepardo, alinhamento da modelagem voltada ao contexto fiscal e tributário. Construção de estruturas analíticas que conectam compras, finanças, contratos e informações fiscais em uma visão integrada para consumo analítico.",
+    "timeline.qsoft.period": "Fev 2026 — Set 2026",
+    "timeline.qsoft.title": "Data Engineering Assistant",
     "timeline.qsoft.desc": "Engenharia de Dados Multicloud (AWS, Azure, GCP, OCI): desenvolvimento e manutenção de pipelines ETL com PySpark, SQL e Databricks. Automatização da cotação do dólar via API do Banco Central do Brasil. Arquitetura Medallion com Delta Lake, ingestão com ADF e APIs REST, e versionamento com Azure DevOps.",
     "timeline.bmw.period": "Nov 2024 — Ago 2025",
     "timeline.bmw.title": "Warranty Analyst — BMW Group",
@@ -114,7 +117,7 @@ const translations = {
     "cert.python": "Python para Data Science",
     "cert.ada": "Engenharia de Dados (Ada Tech)",
 
-    "typewriter": ["Data Engineer", "Engenheiro de Dados", "PySpark Developer", "Azure Data Factory"]
+    "typewriter": ["Data Engineer", "Engenheiro de Dados", "PySpark Developer", "SAP ERP & Ariba", "Guepardo Analytics"]
   },
 
   en: {
@@ -137,7 +140,7 @@ const translations = {
     "about.subtitle": "Get to know me",
     "about.title": "About Me",
     "about.intro": "Data Engineer focused on reliable pipelines and scalable cloud solutions.",
-    "about.description": "Data professional with strong experience in multicloud FinOps initiatives (AWS, Azure, GCP, OCI), structuring daily cloud cost analytical bases. Experienced in developing automations, such as dollar exchange rate ingestion, and creating cloud resource inventories (disks, VMs, etc.) in OCI. Solid technical background with PySpark, SQL, Databricks, Azure Data Factory, and Delta Lake in building reliable data pipelines.",
+    "about.description": "<p>Currently working as a Mid-level Data Engineer, I operate end-to-end in the construction and evolution of analytical cloud solutions. My daily work spans from the integration and ingestion of various sources to the processing, modeling, and serving of data using a Medallion architecture, heavily utilizing PySpark, SQL, Databricks, and Azure Data Factory.</p><p>I have strong experience consolidating complex business domains—such as multicloud FinOps (AWS, Azure, GCP, OCI) and procurement/finance routines within the SAP ecosystem (ERP, Ariba, Guepardo)—transforming scattered data into reliable, integrated views that generate real value for business areas and decision-making.</p><p>Beyond developing scalable pipelines, I am involved in data governance, workflow orchestration, and DataOps practices (versioning, CI/CD) using tools like Azure DevOps. I am passionate about solving data architecture challenges and building bridges between technical engineering and the people who actually use the information in practice.</p>",
     "about.education": "Education",
     "about.experience": "Experience",
     "about.certifications": "Certifications",
@@ -146,8 +149,11 @@ const translations = {
     "about.exp.value": "2+ years",
     "about.cert.value": "Databricks, FinOps, Ada",
 
-    "timeline.qsoft.period": "Feb 2026 — Present",
-    "timeline.qsoft.title": "Data Engineering Assistant — QSOFT",
+    "timeline.qsoft2.period": "Sep 2026 — Present",
+    "timeline.qsoft2.title": "Mid-level Data Engineer",
+    "timeline.qsoft2.desc": "Working within Unimed's SAP ERP ecosystem, covering the MM (Materials Management) and FI (Financials) modules, as well as SAP Ariba and Guepardo. Responsible for processing and evolving data from purchase requisitions, orders, contracts, vendors, accounting information, and customer/vendor items, including historical data availability and technical impact assessment.<br><br>Within SAP Ariba, handling supplier data and approval processes with field mapping for Lead Time analysis. In Guepardo, aligning data modeling focused on tax and fiscal contexts. Building analytical structures that connect procurement, finance, contracts, and tax information into an integrated view for analytical consumption.",
+    "timeline.qsoft.period": "Feb 2026 — Sep 2026",
+    "timeline.qsoft.title": "Data Engineering Assistant",
     "timeline.qsoft.desc": "Multicloud Data Engineering (AWS, Azure, GCP, OCI): development and maintenance of ETL pipelines with PySpark, SQL and Databricks. Automation of USD exchange rate ingestion via Brazil Central Bank API. Medallion architecture with Delta Lake, ingestion with ADF and REST APIs, and version control with Azure DevOps.",
     "timeline.bmw.period": "Nov 2024 — Aug 2025",
     "timeline.bmw.title": "Warranty Analyst — BMW Group",
@@ -227,7 +233,7 @@ const translations = {
     "cert.python": "Python for Data Science",
     "cert.ada": "Data Engineering (Ada Tech)",
 
-    "typewriter": ["Data Engineer", "PySpark Developer", "Azure Data Factory", "ETL Architect"]
+    "typewriter": ["Data Engineer", "PySpark Developer", "SAP ERP & Ariba", "Guepardo Analytics", "ETL Architect"]
   },
 
   es: {
@@ -250,7 +256,7 @@ const translations = {
     "about.subtitle": "Conóceme",
     "about.title": "Sobre Mí",
     "about.intro": "Ingeniero de Datos enfocado en pipelines confiables y soluciones escalables en la nube.",
-    "about.description": "Profesional de datos con fuerte experiencia en iniciativas de FinOps multicloud (AWS, Azure, GCP, OCI), estructurando bases analíticas diarias de costos en la nube. Experiencia en el desarrollo de automatizaciones, como la ingestión de la cotización del dólar, y en la creación de inventarios de recursos (discos, VMs y afines) en OCI. Sólida base técnica con PySpark, SQL, Databricks, Azure Data Factory y Delta Lake en la construcción de pipelines de datos confiables.",
+    "about.description": "<p>Actualmente me desempeño como Ingeniero de Datos Pleno, trabajando de principio a fin en la construcción y evolución de soluciones analíticas en la nube. Mi trabajo diario abarca desde la integración e ingestión de diversas fuentes hasta el procesamiento, modelado y disponibilidad de datos utilizando una arquitectura Medallón, apoyándome fuertemente en PySpark, SQL, Databricks y Azure Data Factory.</p><p>Tengo gran experiencia en la consolidación de dominios de negocio complejos —como FinOps multicloud (AWS, Azure, GCP, OCI) y rutinas de compras y finanzas en el ecosistema SAP (ERP, Ariba, Guepardo)— transformando datos dispersos en vistas integradas y confiables que generan valor real para las áreas de negocio y la toma de decisiones.</p><p>Además del desarrollo de pipelines escalables, participo en la gobernanza del entorno de datos, orquestación de flujos de trabajo y prácticas de DataOps (control de versiones, CI/CD) utilizando herramientas como Azure DevOps. Me apasiona resolver problemas de arquitectura de datos y construir puentes entre la ingeniería técnica y las personas que utilizan la información en la práctica.</p>",
     "about.education": "Educación",
     "about.experience": "Experiencia",
     "about.certifications": "Certificaciones",
@@ -259,8 +265,11 @@ const translations = {
     "about.exp.value": "2+ años",
     "about.cert.value": "Databricks, FinOps, Ada",
 
-    "timeline.qsoft.period": "Feb 2026 — Presente",
-    "timeline.qsoft.title": "Asistente de Ingeniería de Datos — QSOFT",
+    "timeline.qsoft2.period": "Sep 2026 — Presente",
+    "timeline.qsoft2.title": "Ingeniero de Datos Pleno",
+    "timeline.qsoft2.desc": "Actuación en el ecosistema SAP ERP de Unimed, abarcando los módulos MM (Materials Management) y FI (Financials), además de las frentes SAP Ariba y Guepardo. Responsable del procesamiento y evolución de datos de solicitudes, pedidos, contratos, proveedores, información contable y partidas de clientes/proveedores, incluyendo disponibilización de datos históricos y evaluación de impactos técnicos.<br><br>En SAP Ariba, actuación sobre datos de proveedores y procesos de aprobación con mapeo de campos para análisis de Lead Time. En Guepardo, alineamiento del modelado enfocado al contexto fiscal y tributario. Construcción de estructuras analíticas que conectan compras, finanzas, contratos e información fiscal en una vista integrada para consumo analítico.",
+    "timeline.qsoft.period": "Feb 2026 — Sep 2026",
+    "timeline.qsoft.title": "Asistente de Ingeniería de Datos",
     "timeline.qsoft.desc": "Ingeniería de Datos Multicloud (AWS, Azure, GCP, OCI): desarrollo y mantenimiento de pipelines ETL con PySpark, SQL y Databricks. Automatización de la cotización del dólar vía API del Banco Central de Brasil. Arquitectura Medallion con Delta Lake, ingestión con ADF y APIs REST, y control de versiones con Azure DevOps.",
     "timeline.bmw.period": "Nov 2024 — Ago 2025",
     "timeline.bmw.title": "Analista de Garantía — BMW Group",
@@ -340,7 +349,7 @@ const translations = {
     "cert.python": "Python para Data Science",
     "cert.ada": "Ingeniería de Datos (Ada Tech)",
 
-    "typewriter": ["Ingeniero de Datos", "Data Engineer", "PySpark Developer", "Azure Data Factory"]
+    "typewriter": ["Ingeniero de Datos", "Data Engineer", "SAP ERP & Ariba", "Guepardo Analytics"]
   }
 };
 
@@ -369,7 +378,7 @@ function applyLang(lang) {
 
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.dataset.i18n;
-    if (t[key] !== undefined) el.textContent = t[key];
+    if (t[key] !== undefined) el.innerHTML = t[key];
   });
 
   // Update lang button
